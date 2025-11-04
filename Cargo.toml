@@ -1,0 +1,25 @@
+[package]
+name = "caretta-journal"
+edition.workspace = true
+version.workspace = true
+description.workspace = true
+license.workspace = true
+repository.workspace = true
+exclude = [".gitignore"]
+
+
+[dependencies]
+caretta-journal-core.workspace = true
+
+[workspace]
+members = [".", "core", "mobile"]
+
+[workspace.package]
+edition = "2024"
+version = "0.0.0"
+description = "A journal app with serverless synchronization via caretta-sync"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/fluo10/caretta-journal" 
+
+[workspace.dependencies]
+caretta-journal-core = {path = "core", version = "0.0.0"}

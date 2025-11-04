@@ -1,0 +1,10 @@
+[package]
+name = "caretta-journal-mobile"
+edition.workspace = true
+version.workspace = true
+description.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+caretta-journal-core.workspace = true
